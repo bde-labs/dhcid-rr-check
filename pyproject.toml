@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dhcid-rr-check"
+version = "0.1.0"
+description = "Check one saved DHCID line for identifier type, digest type, and digest length."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["dns", "dhcid", "dhcp", "base64", "record"]
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/dhcid-rr-check"
+Issues = "https://github.com/bde-labs/dhcid-rr-check/issues"
+
+[project.scripts]
+dhcid-rr-check = "dhcid_rr_check.cli:main"
+
+[tool.setuptools]
+packages = ["dhcid_rr_check"]

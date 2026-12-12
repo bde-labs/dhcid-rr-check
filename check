@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests
+if find . \( -name __pycache__ -o -name '*.pyc' -o -type l \) -print | grep -q .; then
+    printf '%s\n' 'Cache files or symlinks found' >&2
+    exit 1
+fi
